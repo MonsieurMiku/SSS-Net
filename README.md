@@ -2,7 +2,8 @@
 
 Sonar imaging presents a uniquely challenging environment for computer vision. Factors such as low signal-to-noise ratios, speckle noise, acoustic shadows, complex seabed textures, and the inherently low-resolution nature of sonar returns often undermine the performance of traditional segmentation models. To address these challenges, this work introduces UnderWater SSS-Net, a segmentation framework purpose-built for sonar-based underwater scenes.
 
-![sss](fig.png) 
+<img src='fig.png'>
+
 
 # Train data
 ```
